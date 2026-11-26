@@ -98,7 +98,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <span
               className={`px-2 py-0.5 font-medium rounded ${
                 !isDemoMode
-                  ? 'bg-emerald-600 text-white font-semibold'
+                  ? 'bg-blue-600 text-white font-semibold'
                   : 'text-slate-500 hover:text-slate-800'
               } cursor-pointer transition-colors`}
               onClick={() => setIsDemoMode(false)}
